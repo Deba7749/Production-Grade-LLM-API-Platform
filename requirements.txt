@@ -29,7 +29,7 @@ tenacity==8.2.3
 # PyTorch with CUDA support for RTX 2000 Ada (CUDA 13.0)
 torch==2.5.1
 transformers==4.46.3
-sentencepiece==0.2.0  # Required for Donut tokenizer
+sentencepiece==0.2.1  # Required for Donut tokenizer
 protobuf==6.33.1  # Required for XLM-RoBERTa tokenizer
 
 # Monitoring
