@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow
+mlruns/
+
+# Test data (locally generated)
+test_data/
+
+# Reports (contain security data)
+reports/
+
+# MyPy and Ruff cache
+.mypy_cache/
+.ruff_cache/
+
+# Production values (contains sensitive defaults)
+production-values.yaml
+
+# Helm downloaded dependencies
+helm/*/charts/
+helm/*/Chart.lock
+
+# Downloaded binaries
+minikube-linux-amd64
+
+# Personal scripts and docs (not for public repo)
+scripts/k8s-switch.sh
+scripts/my-dashboard.sh
+docs/kubernetes-contexts.md
+docs/
